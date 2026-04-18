@@ -1,0 +1,2 @@
+# SobrietyCounter
+FOSS SobrietyCounter
