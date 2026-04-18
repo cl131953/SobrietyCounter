@@ -1,3 +1,14 @@
+The pre-compiled APK is in the repo above. 
+
+You will need to enable unknown sources to install this app. 
+
+You only need the instructions below if you are editing or recompiling the apk yourself.
+
+
+
+
+
+
 # Counter
 
 A dead-simple addiction / sobriety timer for Android. Supports multiple counters.
